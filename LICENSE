@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 Justin McLean
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+The TV power codes
+
+firmware/src/codes.h and firmware/src/tv_codes.h are not under the MIT licence
+above. They are derived from WORLD_IR_CODES.h in the Arduino TV-B-Gone port:
+
+  TV-B-Gone Firmware version 1.2, (c) Mitch Altman + Limor Fried 2009.
+  Codes captured from Generation 3 TV-B-Gone by Limor Fried & Mitch Altman.
+  Arduino port by Ken Shirriff, with updates by Mitch Altman and Gabriel Staples.
+  https://github.com/shirriff/Arduino-TV-B-Gone
+
+They are licensed under Creative Commons Attribution-ShareAlike 2.5:
+https://creativecommons.org/licenses/by-sa/2.5/
