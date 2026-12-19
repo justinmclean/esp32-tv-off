@@ -9,8 +9,6 @@ A TV-B-Gone for the M5Stack CoreS3 that tries the TVs it can see first. It liste
 - M5Stack CoreS3.
 - M5Stack IR Unit on Port A. Its LED is on GPIO 2 and its receiver on GPIO 1.
 
-Point the IR Unit at the TV. Like any remote, it needs a clear line to the TV.
-
 ## Using it
 
 The screen lists the TVs found nearby, with how each was found and its signal strength. A TV not heard for a minute drops off.
